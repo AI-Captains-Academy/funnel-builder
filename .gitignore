@@ -1,0 +1,34 @@
+# Generated funnel output
+output/*/
+!output/.gitkeep
+output/
+
+# Member config (personal/private)
+config/member-profile.md
+config/lead-criteria.md
+
+# Secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local Claude Code settings (session-specific permissions)
+.claude/settings.local.json
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Local Netlify folder
+.netlify
+
+# Vercel local folder
+.vercel/
+
+# Archives
+*.zip

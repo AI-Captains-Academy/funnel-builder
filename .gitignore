@@ -14,9 +14,6 @@ config/lead-criteria.md
 .DS_Store
 Thumbs.db
 
-# Local Claude Code settings (session-specific permissions)
-.claude/settings.local.json
-
 # Editor files
 *.swp
 *.swo

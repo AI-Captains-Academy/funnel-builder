@@ -17,9 +17,10 @@ Follow the Context Engineering rules in CLAUDE.md:
 ### Step 1: Validate
 
 1. Read `config/member-profile.md` to check the deploy target (Vercel or Netlify)
-2. Verify `output/$ARGUMENTS/site/index.html` exists
-3. Verify `output/$ARGUMENTS/site/thank-you.html` exists
-4. Verify `output/$ARGUMENTS/site/vercel.json` exists
+2. Read `output/$ARGUMENTS/plan.md` to find the mode. If the plan's mode is light (in any wording or case), skip item 4. If `plan.md` is missing, treat it as full mode.
+3. Verify `output/$ARGUMENTS/site/index.html` exists
+4. Full mode only: verify `output/$ARGUMENTS/site/thank-you.html` exists (light mode does not build a thank-you page)
+5. Verify `output/$ARGUMENTS/site/vercel.json` exists
 
 If any file is missing, report the error and stop.
 
@@ -60,5 +61,17 @@ Landing page deployed for [client name].
 Live URL: [deployed URL]
 
 Send this link to your prospect.
+```
+
+Full mode only, add:
+
+```
 The thank-you page is at: [deployed URL]/thank-you
+```
+
+Light mode only, and only if `output/$ARGUMENTS/site/index.html` still contains `{{FORM_ACTION_URL}}`, add:
+
+```
+The signup form on this page is not connected yet. Anyone who fills it in gets an error page.
+See "Signup Form" in output/$ARGUMENTS/README.md.
 ```

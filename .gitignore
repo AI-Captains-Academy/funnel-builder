@@ -1,11 +1,11 @@
 # Generated funnel output
-output/*/
-!output/.gitkeep
 output/
 
 # Member config (personal/private)
 config/member-profile.md
-config/lead-criteria.md
+
+# Personal Claude Code settings
+.claude/settings.local.json
 
 # Secrets
 .env

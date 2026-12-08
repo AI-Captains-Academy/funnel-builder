@@ -80,7 +80,7 @@ Task tool with all that content pasted  <- doubled context usage
 ## Workflow: /build-funnel
 
 ### Phase 1: Input & Planning (MANDATORY)
-1. Read `config/member-profile.md` for member branding/niche
+1. Read `config/member-profile.md` for member branding/niche. If it does not exist, tell the user to run `/setup` first and stop.
 2. Collect: business name, URL, what they sell, target customer, client logo (path or URL)
 3. **Ask: "Light mode or full mode?"**
    - **Light**: Landing page + live site + cold email. Faster, fewer tokens. Good for initial prospecting.
@@ -143,7 +143,7 @@ L1. Spawn **Cover Letter Writer** (max_turns: 10) for cold email:
 
 L2. Verify `sales/cold-email.md` exists.
 
-L3. Generate `output/<client-slug>/README.md` with light mode file list.
+L3. Generate `output/<client-slug>/README.md` with light mode file list, Signup Form section, and Live URL section.
 
 L4. Report results:
 ```
@@ -151,6 +151,8 @@ Light mode funnel complete for [Client Business Name].
 
 Landing page: output/<client-slug>/site/index.html
 Cold email: output/<client-slug>/sales/cold-email.md
+
+The landing page's signup form is not connected yet. See "Signup Form" in output/<client-slug>/README.md.
 
 Next steps:
 1. Run `/deploy <client-slug>` to publish the landing page

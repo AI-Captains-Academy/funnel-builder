@@ -6,14 +6,22 @@ Built for the "proof-of-work" sales motion: build the funnel first, send the pro
 
 ## Requirements
 
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) CLI installed and configured
+- [Claude Code](https://code.claude.com/docs/en/setup) CLI installed and configured
+- [Git](https://git-scm.com/downloads), to copy the rig
+- For `/deploy` only: [Node.js](https://nodejs.org/) and a free [Vercel](https://vercel.com/signup) or [Netlify](https://app.netlify.com/signup) account
 
 ## Setup
 
-1. Clone this repo
-2. Open the `funnel-builder/` directory in Claude Code
-3. Run `/setup` to configure your branding, niche, and pricing
-4. You're ready to build funnels
+1. Copy the rig and open it in Claude Code:
+
+   ```bash
+   git clone https://github.com/AI-Captains-Academy/funnel-builder.git
+   cd funnel-builder
+   claude
+   ```
+
+2. Run `/setup` to configure your branding, niche, and pricing
+3. Run `/build-funnel` to build your first funnel
 
 ## Usage
 
@@ -31,15 +39,15 @@ You'll be asked for:
 - Client logo (path or URL)
 - Mode: light or full
 
-The rig runs a 9-agent pipeline:
+The rig runs an 8-agent pipeline:
 
 1. **Business Researcher** -- analyzes the client's website and market
 2. **Funnel Strategist** -- designs the funnel architecture
 3. **Copywriter** (x5 full, x1 light) -- writes landing page, lead magnet outline, emails, thank-you page, ads
 4. **Front-End Designer** -- creates a unique visual design brief per client
 5. **Page Builder** -- generates deployable HTML pages from scratch
-6. **Design Reviewer** -- validates HTML layout, typography, and design brief adherence
-7. **Cover Letter Writer** -- writes a personalized sales letter (150-250 words, 3 subject lines)
+6. **Cover Letter Writer** -- writes a personalized sales letter (150-250 words, 3 subject lines)
+7. **Design Reviewer** -- validates HTML layout, typography, and design brief adherence
 8. **Quality Reviewer** -- validates everything before delivery
 
 Output lands in `output/<client-slug>/`.
@@ -129,3 +137,7 @@ Your settings live in `config/member-profile.md`. Run `/setup` to configure, or 
 | `/setup` | Configure your branding, niche, and preferences |
 | `/build-funnel` | Generate a complete funnel for a client |
 | `/deploy <slug>` | Publish the landing page |
+
+## Credits
+
+Inspired by the [safe-agentic-workflow](https://github.com/bybren-llc/safe-agentic-workflow) pattern by Bybren LLC.

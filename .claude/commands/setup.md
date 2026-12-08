@@ -103,6 +103,6 @@ Setup complete. Your profile is saved at config/member-profile.md.
 
 You can edit it anytime. Run /build-funnel to generate your first client funnel.
 
-Note: Tool permissions are pre-configured in .claude/settings.local.json.
+Note: Tool permissions are pre-configured in .claude/settings.json.
 You won't need to approve individual tool calls during funnel builds.
 ```
